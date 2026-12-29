@@ -1,0 +1,44 @@
+/* Neon pulse redesign — layered over the existing NexusShop layout. */
+:root{color-scheme:dark;--ink:#eaf8ff;--muted:#91a8bd;--paper:#070b18;--line:#25334a;--brand:#00e5ff;--brand2:#8b5cf6;--shadow:0 18px 55px #00d9ff16}
+html,body{background:#070b18!important;color:#eaf8ff!important}
+body{background-image:radial-gradient(ellipse at 12% 8%,#142b5066,transparent 34%),radial-gradient(ellipse at 88% 32%,#32145a44,transparent 32%);background-attachment:fixed}
+.announcement{background:#080d1b;border-bottom:1px solid #00e5ff38;color:#bcefff;letter-spacing:.13em}
+.announcement b,.eyebrow,.kicker,.link{color:#00e5ff}
+header{background:#080d1be8!important;border-bottom:1px solid #00e5ff28!important;box-shadow:0 8px 30px #0003}
+.brand i{background:linear-gradient(135deg,#00e5ff,#8b5cf6);box-shadow:0 0 22px #00e5ff55}
+.brand em{color:#00e5ff}
+nav{color:#a9bed2}nav a{transition:color .2s,text-shadow .2s}nav a:hover{color:#00e5ff;text-shadow:0 0 14px #00e5ff88}
+.search,.icon-btn,.category,.product,.review,.filter,.sort{background:#101a2b!important;color:#eaf8ff!important;border-color:#263b56!important}
+.search:focus-within,.icon-btn:hover{border-color:#00e5ff!important;box-shadow:0 0 18px #00e5ff35}
+.search input{color:#eaf8ff}.search input::placeholder{color:#7891aa}
+.icon-btn:hover{background:#11283a!important;color:#00e5ff!important}
+.count,.tag.sale{background:#00e5ff;color:#07111e}
+.hero-panel{border:1px solid #00e5ff50;box-shadow:0 0 55px #00cfff1c,0 24px 70px #0006}
+.hero-panel:before{background:linear-gradient(90deg,#050a18f2 0%,#091329d9 48%,#09132935 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}
+.hero h1 span{color:#00e5ff;text-shadow:0 0 28px #00e5ff65}
+.btn.primary{background:linear-gradient(110deg,#00d9f5,#8b5cf6);color:#06111e;box-shadow:0 0 24px #00d9f544}
+.btn.primary:hover{background:linear-gradient(110deg,#8b5cf6,#00d9f5);box-shadow:0 0 34px #00d9f577}
+.benefit{border-color:#25334a}.benefit i,.category i{background:#10273a!important;color:#00e5ff!important;box-shadow:inset 0 0 20px #00e5ff0d}
+.section h2{color:#eaf8ff}.sub,.benefit small{color:#91a8bd}
+.category,.product,.review{background:linear-gradient(145deg,#111d31,#0c1424)!important;border:1px solid #253b57!important;box-shadow:0 8px 26px #0002}
+.category:hover,.product:hover,.review:hover{border-color:#00e5ff88!important;box-shadow:0 12px 38px #00cfff1c,0 0 0 1px #00e5ff20;transform:translateY(-6px)}
+.filter{color:#a9bed2}.filter.active,.filter:hover{background:#00dff5!important;border-color:#00dff5!important;color:#07111e!important;box-shadow:0 0 18px #00dff555}
+.sort{color:#eaf8ff}.photo{background:#0b1424}.photo img{filter:saturate(.92)}
+.tag{background:#15263b;color:#c7f8ff}.wish{background:#0b1424;color:#c9e8f5}.wish.on{color:#ff62c7}
+.add{background:#132239!important;color:#dff9ff!important;border-color:#2b4968!important;transition:.2s}.add:hover{background:#00dff5!important;color:#06111e!important;border-color:#00dff5!important;box-shadow:0 0 18px #00dff555}
+.deal{background:linear-gradient(135deg,#10283b,#20153d)!important;border:1px solid #00e5ff48;box-shadow:0 0 40px #00d9ff13}
+.deal-copy p{color:#b2c4d5}.deal-price{color:#eaf8ff}.deal-price del{color:#8ea4b8}.time{background:#0a1425;color:#eaf8ff;border:1px solid #28425f}.time b{color:#00e5ff}
+.editorial-card{border:1px solid #00e5ff38}.editorial-card:after{background:linear-gradient(0deg,#050a18e8,transparent 75%)}
+.newsletter{background:linear-gradient(120deg,#101d34,#21133d);border:1px solid #00e5ff4a;box-shadow:0 0 45px #00d9ff12}
+.newsletter input{background:#091326!important;border-color:#31506d!important;color:#eaf8ff!important}
+.review blockquote{color:#b5c7d8}.stars{color:#00e5ff}.person small{color:#91a8bd}
+footer{background:#080d1b;border-top:1px solid #24364f}.footer-col a,.footer-about p,.footer-bottom{color:#91a8bd}
+.toast{background:#10243a;color:#eafcff;border:1px solid #00e5ff66;box-shadow:0 0 28px #00d9ff2c}
+.mobile-nav{background:#0b1424!important;border-color:#263b56!important}.mobile-nav a{color:#dff6ff!important}
+.empty{background:#101a2b;border-color:#35516c;color:#a9bed2}
+:focus-visible{outline:2px solid #00e5ff!important;outline-offset:3px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s ease}.reveal.is-visible{opacity:1;transform:none}
+.product{transform-style:preserve-3d;will-change:transform}
+#scrollProgress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;background:linear-gradient(90deg,#00e5ff,#a855f7);box-shadow:0 0 12px #00e5ff}
+@media(max-width:720px){.hero-panel:before{background:linear-gradient(90deg,#050a18ed,#09132982),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85") center/cover}.newsletter{background:linear-gradient(145deg,#101d34,#21133d)}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.product{will-change:auto}}
